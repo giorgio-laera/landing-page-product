@@ -1,10 +1,114 @@
 
-@media screen and (min-width: 576px){
-    .header h1{
-    color: yellow;
+
+ @media screen and (max-width: 768px){
+/* navBar */
+.header .containerMenu {
+    width: 60%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    flex-direction: column;
+    background-color: white;
+    justify-content: center;
+    gap: 1rem;
+    display: none;
 }
+.header .containerMenu div{
+       width: 100%;
+       align-items: center;
+
+
+ 
 }
-@media screen and (min-width: 768px){
-    .header h1 {
-        color: blue;
-}}
+.header .containerMenu button{
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 0;
+    background-color: white;
+}
+.navbar button {
+     margin-right: 1rem;
+    width: 3rem;
+    height: 3rem;
+    position: relative;
+    border: 0;
+    background-color: white;
+}
+.navbar button img{
+    transform: scale(0.5);
+    position: absolute;
+    top: -2rem;
+    right: -2rem;
+}
+.header ul {
+   
+    list-style-type: none;
+    width: 10rem;
+    
+}
+
+.header a {
+    text-decoration: none;
+    padding: 1rem;
+}
+
+.header .navbar {
+    background-color: white;
+    justify-content: space-between;
+    margin: 1rem 0;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+/************************** BANNER *************************** */
+.header .containerBanner {
+   position: relative;
+    width: 100%;
+    height: 26rem;
+    overflow: hidden;
+}
+
+.header .containerBanner img {
+
+    width: 100%;
+   position: absolute;
+bottom: -7%;
+}
+.header .bannerBg{
+    background-image: url(/public/imgs/banner-bg.png);
+     width: 100%;
+    height: 26rem;
+}
+.header .bannerBg div{
+    align-self: center;
+    margin: 0 auto;
+    width: 52%;
+    text-align: center;
+    font-size: 18px;
+    
+}
+.header .bannerBg p{
+    margin-bottom: 2rem;
+}
+.header .bannerBg a{
+
+    border: solid 1px;
+    padding: 0.8rem;
+   
+}
+ }
+
+
+ @media screen and (min-width: 768px){
+.navbar button {
+    display: none;
+}
+.header .containerMenu{
+    display: block;
+}
+.header .containerMenu div{
+    display: none;
+}
+} 

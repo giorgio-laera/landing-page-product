@@ -4,6 +4,10 @@
   padding: 0;
   box-sizing: border-box;
   color: #3d3a38 ;
+  font-weight: 400;
+  /* Font-size: 16px; */
+  line-height: 1.5;
+  
 }
 /* utilitis */
 .dFlex{
