@@ -13,3 +13,7 @@
 .dFlex{
   display: flex;
 }
+.dGrid{
+  display: grid;
+  grid-template-columns: repeat(12, 8.3%);
+}
